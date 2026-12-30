@@ -1,6 +1,6 @@
 # Norbert Cano — GIS Portfolio
 
-Geospatial analysis, raster modeling, and cartography using QGIS. Focused on environmental hazard mapping, site suitability, and energy/oil & gas infrastructure.
+Geospatial analysis, raster modeling, and cartography using QGIS. Focused on energy/oil & gas infrastructure, environmental hazard mapping, and site suitability.
 
 ---
 ## 1. Oil & Gas Infrastructure & Well Density — Ellis County, Kansas
