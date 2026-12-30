@@ -21,3 +21,5 @@ Geospatial analysis, raster modeling, and cartography using QGIS. Focused on env
   * High + Very High: 19 (12.4%)
 * **Data Sources:** USGS DEM, SGMC Geology, PRISM Climate Data, DOGAMI SLIDO Landslide Inventory.
 * **Tools Used:** QGIS (Raster Calculator, Reclassify, Print Layout, HTML styling)
+---
+*Featured Cartography: [Ellis County Oil & Gas Infrastructure & Well Density Map](https://github.com/n-canoo/ellis-county-oil-gas-map)*
